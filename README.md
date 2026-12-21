@@ -1,7 +1,13 @@
 # Rust Bindings for tonlibjson Library
 
 This repository contains the Rust bindings for tonlib library (https://github.com/ton-blockchain/ton), allowing developers to use tonlib functionality in their Rust applications.
-The default source build in version 2026.11.0 uses the upstream [TON v2026.11 release](https://github.com/ton-blockchain/ton/releases/tag/v2026.11).
+The default source build in version 2026.12.0 uses the upstream [TON v2026.12 release](https://github.com/ton-blockchain/ton/releases/tag/v2026.12).
+
+## TON 2026.12 compatibility
+
+The `tonlibjson` and emulator C exports are unchanged from TON v2026.11, so this
+release requires no Rust FFI signature changes. The upstream release includes
+networking, validator, and block-format changes; see the [TON v2026.12 release notes](https://github.com/ton-blockchain/ton/releases/tag/v2026.12).
 
 ## TON 2026.11 compatibility
 
